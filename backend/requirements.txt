@@ -1,0 +1,22 @@
+# AI Sentinel backend bağımlılıkları (Python 3.11 veya 3.12)
+#
+# ÖNEMLİ: torch ve torchvision bu dosyada YOK. GPU (CUDA) destekli sürümü
+# https://pytorch.org/get-started/locally adresindeki komutla ayrıca kurun, örn.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+#
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pydantic>=2.6
+numpy>=1.26
+pillow>=10.0
+opencv-python-headless>=4.9
+scikit-learn>=1.4
+joblib>=1.3
+pymupdf>=1.24
+reportlab>=4.0
+langdetect>=1.0.9
+tzdata
+transformers>=4.44
+safetensors>=0.4
+pytest>=8.0

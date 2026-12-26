@@ -1,0 +1,5 @@
+# Eğitim scriptleri için ek paketler (backend/requirements.txt'e ek olarak)
+pandas>=2.0
+matplotlib>=3.8
+pyarrow>=15.0
+huggingface_hub>=0.23

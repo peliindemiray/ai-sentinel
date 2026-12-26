@@ -1,0 +1,46 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+frontend/dist/
+backend/data/
+backend/.env
+backend/models/text/*
+backend/models/image/*
+!backend/models/**/.gitkeep
+backend/models/lid.176.ftz
+training/data/
+scripts/smoke_test_sonuc.md
+training/gemini_api_key.txt
+
+# Beren - gorsel deneyleri (buyuk veri ve model dosyalari depoya girmez)
+training/image/experiments/dataset_*/
+training/image/experiments/*_dataset_raw/
+training/image/experiments/dataset_raw/
+training/image/experiments/dataset_inventory/
+training/image/experiments/external_test/
+training/image/experiments/gorsel_ornekleri/
+training/image/experiments/models/
+*.pt
+*.pth
+*.onnx
+*.parquet
+*.sqlite
+reports/
+
+gece_gunlugu.txt
+
+# Gunlukler, final raporu ve makale metni iceren demo/test belgeleri depoya girmez
+*_gunlugu.txt
+docs/*.docx
+docs/*.pdf
+docs/test_metinleri.txt
+test_dosyalari/
+
+# Demo ornekleri makale paragraflari ve veri seti gorselleri icerir; yerelde uretilir, depoya girmez
+backend/samples/*
+!backend/samples/README.md
+
+# Ic planlama belgeleri (eski gorev dagilimi iceriyor) depoya girmez
+docs/
