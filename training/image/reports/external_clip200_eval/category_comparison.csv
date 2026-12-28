@@ -1,0 +1,17 @@
+﻿model,category,n,accuracy
+convnext_tiny,human,50,0.84
+convnext_tiny,animal,50,0.96
+convnext_tiny,nature,50,0.88
+convnext_tiny,object,50,0.8
+resnet50,human,50,0.86
+resnet50,animal,50,0.92
+resnet50,nature,50,0.92
+resnet50,object,50,0.84
+efficientnet_b0,human,50,0.78
+efficientnet_b0,animal,50,0.92
+efficientnet_b0,nature,50,0.84
+efficientnet_b0,object,50,0.78
+densenet121,human,50,0.8
+densenet121,animal,50,0.94
+densenet121,nature,50,0.86
+densenet121,object,50,0.84
