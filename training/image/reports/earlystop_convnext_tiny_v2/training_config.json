@@ -1,0 +1,31 @@
+{
+  "args": {
+    "data": "dataset_expanded_split",
+    "arch": "convnext_tiny",
+    "out": "models/earlystop_convnext_tiny_v2",
+    "max_epochs": null,
+    "batch_size": 16,
+    "lr": 0.0001,
+    "weight_decay": 0.05,
+    "img_size": 224,
+    "preprocess": "canonical_v1",
+    "workers": 0,
+    "patience": 5,
+    "min_delta": 0.0001,
+    "seed": 42,
+    "check_only": false
+  },
+  "torch_version": "2.15.0+cu132",
+  "selection": "En düşük calibration öncesi validation loss; eşitlikte önceki epoch",
+  "early_stopping": {
+    "monitor": "val_loss",
+    "mode": "min",
+    "patience": 5,
+    "min_delta": 0.0001,
+    "max_epochs": null
+  },
+  "lr_schedule": "İlk epoch'un %30'u warmup; ardından sabit LR (toplam epoch sayısından bağımsız)",
+  "train_accuracy": "Online, eğitim augmentasyonları ve güncellenen ağırlıklarla",
+  "val_loss": "Kalibrasyon öncesi, train ile aynı ağırlıklı cross-entropy",
+  "test_usage": "Test yalnız en iyi val checkpoint seçildikten sonra; sabit test önceki deneylerde de kullanılmıştır."
+}

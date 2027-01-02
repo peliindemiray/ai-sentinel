@@ -1,0 +1,9 @@
+model,experiment,accuracy,macro_f1,real_to_ai,ai_to_real
+convnext_tiny,audit,0.87,0.8693598633303186,20,6
+convnext_tiny,earlystop,0.825,0.8246449059345174,22,13
+resnet50,audit,0.88,0.8796992481203008,17,7
+resnet50,earlystop,0.81,0.8099809980998101,20,18
+efficientnet_b0,audit,0.83,0.8289049919484702,25,9
+efficientnet_b0,earlystop,0.86,0.8594941790445605,20,8
+densenet121,audit,0.865,0.864726070292342,18,9
+densenet121,earlystop,0.81,0.809313528703332,25,13

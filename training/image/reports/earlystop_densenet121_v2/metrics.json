@@ -1,0 +1,795 @@
+{
+  "n": 10000,
+  "accuracy": 0.9219,
+  "macro_precision": 0.9220861399877347,
+  "macro_recall": 0.9218999999999999,
+  "macro_f1": 0.921891388525585,
+  "ece": 0.0025668613554095565,
+  "sinif_bazli": {
+    "Real": {
+      "precision": 0.9132223310479922,
+      "recall": 0.9324,
+      "f1": 0.9227115289460665,
+      "destek": 5000
+    },
+    "AI-Generated": {
+      "precision": 0.9309499489274771,
+      "recall": 0.9114,
+      "f1": 0.9210712481051037,
+      "destek": 5000
+    }
+  },
+  "karisiklik_matrisi": [
+    [
+      4662,
+      338
+    ],
+    [
+      443,
+      4557
+    ]
+  ],
+  "siniflar": [
+    "Real",
+    "AI-Generated"
+  ],
+  "yanlis_alarm": 0.0676,
+  "auroc": 0.9778577399999999,
+  "test_breakdown": {
+    "real_source": {
+      "COCO": {
+        "n": 3464,
+        "recall": 0.9494803695150116
+      },
+      "FFHQ": {
+        "n": 961,
+        "recall": 0.8678459937565036
+      },
+      "LandscapesHQ": {
+        "n": 384,
+        "recall": 0.9609375
+      },
+      "VISION": {
+        "n": 191,
+        "recall": 0.8900523560209425
+      }
+    },
+    "ai_architecture": {
+      "PixDiff": {
+        "n": 787,
+        "recall": 0.8958068614993647
+      },
+      "LatDiff": {
+        "n": 3530,
+        "recall": 0.9424929178470255
+      },
+      "GAN": {
+        "n": 683,
+        "recall": 0.7686676427525623
+      }
+    },
+    "ai_model_name": {
+      "DeepFloyd": {
+        "n": 787,
+        "recall": 0.8958068614993647
+      },
+      "upro/openjourney": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "DiT": {
+        "n": 797,
+        "recall": 0.863237139272271
+      },
+      "StyleGAN3": {
+        "n": 683,
+        "recall": 0.7686676427525623
+      },
+      "Johnhex/Clam1.3": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "matgu23/rlst": {
+        "n": 9,
+        "recall": 0.8888888888888888
+      },
+      "alfredplpl/emi": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "Siyam/sftest": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "Kagerage/wriggly-s-extra-gum-artstyle-waifudiffusion": {
+        "n": 19,
+        "recall": 0.8947368421052632
+      },
+      "Guizmus/MosaicArt": {
+        "n": 19,
+        "recall": 0.9473684210526315
+      },
+      "circulus/sd-anireal-v2.7": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "Yntec/RainbowClassicAnime": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "digiplay/counterfeitV2525d_tweak": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Jade1211/textual_inversion_car2": {
+        "n": 19,
+        "recall": 0.9473684210526315
+      },
+      "gfalcao/smkfrt7": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "dxli/can": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "Redamancy2299/dreambooth": {
+        "n": 8,
+        "recall": 0.875
+      },
+      "yuanzheng/familyportrait": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "janetsw/fol": {
+        "n": 19,
+        "recall": 0.9473684210526315
+      },
+      "rishikachinivar/my-lion-qwe": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Daniil-plotnikov/deepvision-8-0": {
+        "n": 19,
+        "recall": 0.9473684210526315
+      },
+      "Severian-Void/Starsector-Portraits": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "Yntec/Lyriel": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "ARDICAI/stable-diffusion-2-1-finetuned": {
+        "n": 19,
+        "recall": 0.9473684210526315
+      },
+      "emilianJR/CyberRealistic_V3": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "Yntec/ChilloutMix": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "sd-dreambooth-library/persona-5-shigenori-style": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "darkvibes/vibes-v2": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "PrithwishDey/my-pet-dog-xzg": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "mounika0321/my-dog": {
+        "n": 10,
+        "recall": 0.9
+      },
+      "stablediffusionapi/onlyrealistic": {
+        "n": 19,
+        "recall": 0.8947368421052632
+      },
+      "DrKley/hellbach": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "frankmoire/nyjha-1-1": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Arsenalalex108/cburnett-helmet-concept-2": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "stablediffusionapi/realistic-vision": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "emilianJR/epiCRealism": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "manosp/textual_inversion_moto": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "Yntec/epiCVision": {
+        "n": 19,
+        "recall": 0.9473684210526315
+      },
+      "sd-dreambooth-library/mustafa-kemal-ataturk-dreamshaper-fine-tune": {
+        "n": 18,
+        "recall": 0.8888888888888888
+      },
+      "sd-dreambooth-library/avator-generator-2": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "hogiahien/LoliV5-edited": {
+        "n": 19,
+        "recall": 0.9473684210526315
+      },
+      "Yntec/elldrethSLucidMix": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "digiplay/SXZ_Luma_v0.98VAE": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "JiafengMao/textual_inversion_cat": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "bhavya25/my-pet-dog": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "jblalock30/viton-mobile-jacket": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Yntec/SuperCuteRemix": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "smokeweed/Gerph": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "digiplay/ChikMix_V3": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "WALIDALI/asmagalally-with-protogen-v2-2": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "Yntec/humu": {
+        "n": 19,
+        "recall": 0.9473684210526315
+      },
+      "AppledaMapple/Reenatest": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "Melcsike/balazsmelinda": {
+        "n": 19,
+        "recall": 0.8947368421052632
+      },
+      "Syedian123/rachel": {
+        "n": 17,
+        "recall": 0.8235294117647058
+      },
+      "Yntec/RealCartoon3D": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Yntec/BabeBae": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "Lumiere123/indian-fashion": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "zigg-ai/127a20cd-e8f6-480b-9eb6-3054df20a427": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "Jade1211/textual_inversion_puppy": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "stablediffusionapi/grapefruit-hentai-mo": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "zigg-ai/16b086fa-ccb9-40e0-95dd-ee6070abfc18": {
+        "n": 9,
+        "recall": 0.8888888888888888
+      },
+      "onion17/straw-weaving": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Revanthraja/Fashiondress": {
+        "n": 19,
+        "recall": 0.9473684210526315
+      },
+      "bulu/whiskey_textual_inversion": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "sd-dreambooth-library/taylorswift": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "digiplay/YabaLMixTrue25D_V1.0": {
+        "n": 19,
+        "recall": 0.8947368421052632
+      },
+      "Yntec/GodMode": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Inukonda/my-pet-dog": {
+        "n": 19,
+        "recall": 0.9473684210526315
+      },
+      "perion/ai-avatar": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "janetsw/nem": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "segmind/Segmind-Vega": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "dereckd/olanmills": {
+        "n": 10,
+        "recall": 1.0
+      },
+      "digiplay/majicMIXfantasy_v1": {
+        "n": 19,
+        "recall": 0.9473684210526315
+      },
+      "coder119/Vectorartz_Diffusion": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "Muhammadreza/mann-e-artistic-1": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "stablediffusionapi/majicmix7": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Yntec/level4": {
+        "n": 19,
+        "recall": 0.9473684210526315
+      },
+      "digiplay/DucHaiten-Real3D-NSFW-V1": {
+        "n": 19,
+        "recall": 0.8947368421052632
+      },
+      "WALIDALI/tripolicasly": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "ourchalet/ourchalet": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Mkh1998/teen-xnaruto": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "Yntec/Aurora": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "SupremeSunLord/german-shepard": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "ckpt/bk-sdm-tiny-2m": {
+        "n": 18,
+        "recall": 0.8333333333333334
+      },
+      "Nani99128/my-pet-dog": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "Yntec/AnythingV3-768": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "Duskfallcrew/duskfallai": {
+        "n": 10,
+        "recall": 1.0
+      },
+      "usman7071/my-car-model": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "dmityul/afrsx": {
+        "n": 9,
+        "recall": 0.8888888888888888
+      },
+      "EnD-Diffusers/BallJointDoll": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "jakobsitter/jakobseeder11": {
+        "n": 10,
+        "recall": 1.0
+      },
+      "poojithapooji/my-pet-dog": {
+        "n": 19,
+        "recall": 0.8947368421052632
+      },
+      "ProGamerGov/Min-Illust-Background-Diffusion": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Yntec/Protogen": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "noodlebob/ghost-model": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "rooban2005/the-tiger": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "WALIDALI/bekitoonly": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "sd-dreambooth-library/original-character-cyclps": {
+        "n": 19,
+        "recall": 0.9473684210526315
+      },
+      "fhgf/openjourney-kan": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "ifif/pkmdlhs-2500-300": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "giangvlcs/textual_inversion_cat": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "Falah/fashion-model": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "digiplay/AbsoluteReality_v1.8.1": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Wilfrenm/dog2": {
+        "n": 18,
+        "recall": 0.7222222222222222
+      },
+      "siri030602/my-pet-dog": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Jade1211/textual_inversion_rocket": {
+        "n": 18,
+        "recall": 0.8333333333333334
+      },
+      "Lahari414/my-pet-cat": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Namoo/namu-stable-diffusion-v2": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "briannlongzhao/34": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "Lekhasri/my-pet-dog": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "frankjoshua/stable-diffusion-xl-base-1.0": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "openskyml/open-diffusion-v2": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "camus-ng/textual_inversion_cory_v2": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "sd-dreambooth-library/BaysaLaban123": {
+        "n": 19,
+        "recall": 0.8421052631578947
+      },
+      "WALIDALI/pillartripoli": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Yntec/theallysMixIIChurned": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "stablediffusionapi/game-icon-institutem": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "Yntec/Deliberate": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "thenameisfazil/attractive-elephant-nxt": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "sravankrishna0207/my-pet-dog": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "trprkkk/miyo-waifu-diffusion": {
+        "n": 18,
+        "recall": 0.8888888888888888
+      },
+      "haytin69/harsha": {
+        "n": 10,
+        "recall": 0.8
+      },
+      "digiplay/MixTape_RocknRoll_v3punk_bake_fp16": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Subhamoy12/my-pet-cat-xzr": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Yntec/GoldenEra": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "rohanpanale/my-rc-car-abc": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "hogiahien/anything-v5-edited": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "Kathermoitheen/my-pet-cat": {
+        "n": 19,
+        "recall": 0.9473684210526315
+      },
+      "Hipsterusername/InvokeAI_Fantasy_and_Art_by_Zovya": {
+        "n": 10,
+        "recall": 1.0
+      },
+      "frtn7/santamonica": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "trappy/lunmemelunmo": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "briannlongzhao/68": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "Fred99774/nandralaunew": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "monke1/bunnio": {
+        "n": 10,
+        "recall": 1.0
+      },
+      "tanya121/my-pet-dog": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "Lumiere123/final-model": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "unrealheinrich/epicrealism-fused-sd_base_tightjeans_v2_w1.0": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "Yntec/realistic-vision-v12": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "tagachi/kara": {
+        "n": 10,
+        "recall": 1.0
+      },
+      "manosp/textual_inversion_moto_toy": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "sd-dreambooth-library/sally-whitemanev": {
+        "n": 16,
+        "recall": 0.9375
+      },
+      "Madhul/Rick_and_Morty_Stable_Diffusion_LORAS": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "emre/mybankconcept": {
+        "n": 18,
+        "recall": 0.8888888888888888
+      },
+      "Rikardo13/rdmj-v-0-1": {
+        "n": 9,
+        "recall": 0.8888888888888888
+      },
+      "Muhammadreza/mann-e-sketches-revised-2": {
+        "n": 20,
+        "recall": 1.0
+      },
+      "sushma16/rabbit": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "Mitsua/mitsua-diffusion-one": {
+        "n": 16,
+        "recall": 0.9375
+      },
+      "Yntec/NyankoMotsiX": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "AmritaLakshmi/kuromi-swg": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "hearmeneigh/sd21-e621-rising-v1": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "stablediffusionapi/van-gogh-diffusion": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "nawed/nawed-new": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "digiplay/ZemiHR_v2_diffusers": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "suvadityamuk/amused-512-pokemon": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "Meina/Unreal_V4.1": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "Falah/arabic-home-decoration-model": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "digiplay/2K": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "Yntec/Remedy": {
+        "n": 19,
+        "recall": 1.0
+      },
+      "briannlongzhao/52": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "hakurei/artstation-diffusion": {
+        "n": 18,
+        "recall": 0.7777777777777778
+      },
+      "dallinmackay/Tron-Legacy-diffusion": {
+        "n": 18,
+        "recall": 0.9444444444444444
+      },
+      "IDKiro/sdxs-512-0.9": {
+        "n": 9,
+        "recall": 0.7777777777777778
+      },
+      "Fred99774/riobiagirlnew": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "pavpanda/charizard-is-blastoise-dup": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "Blackcoffer/aranza": {
+        "n": 9,
+        "recall": 0.8888888888888888
+      },
+      "stablediffusionapi/clearhung-anime": {
+        "n": 10,
+        "recall": 1.0
+      },
+      "Reshad/reshad-face-model": {
+        "n": 10,
+        "recall": 1.0
+      },
+      "metametaivan/anime-test": {
+        "n": 18,
+        "recall": 1.0
+      },
+      "nicky007/stable-diffusion-logo-fine-tuned": {
+        "n": 18,
+        "recall": 0.8888888888888888
+      },
+      "ahmed-naseer/desgngen-21k-to-23k": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "shakti08/my-pet-dog": {
+        "n": 9,
+        "recall": 1.0
+      },
+      "charliegrc/mattj": {
+        "n": 10,
+        "recall": 1.0
+      },
+      "mln-wave/my-cute-pet-dog-xzg": {
+        "n": 9,
+        "recall": 0.8888888888888888
+      }
+    }
+  },
+  "preprocess": "canonical_v1",
+  "ece_kalibrasyon_oncesi": 0.015518922268303722,
+  "sicaklik": 1.2106353285911393,
+  "en_iyi_epoch": 10,
+  "egitim_suresi_dk": 709.32,
+  "validation_best": {
+    "epoch": 10,
+    "egitim_kaybi": 0.14019154356935373,
+    "train_accuracy": 0.9445277777777777,
+    "val_loss": 0.18467646837234497,
+    "val_macro_f1": 0.9229873822527083,
+    "val_accuracy": 0.923,
+    "lr": 0.0001,
+    "epoch_suresi_dk": 45.1,
+    "best_val_loss": 0.18467646837234497,
+    "best_epoch_so_far": 10,
+    "epochs_without_significant_improvement": 0
+  },
+  "selection_metric": "val_loss",
+  "completed_epochs": 15,
+  "best_val_loss": 0.18467646837234497,
+  "stop_reason": "validation_loss_plateau",
+  "early_stopping": {
+    "patience": 5,
+    "min_delta": 0.0001,
+    "max_epochs": null
+  },
+  "manifest_sha256": "0075c01cd8a199fc97809f74ec32b5961fbfd386d705d7efa611adc5928e7ac4",
+  "tepe_vram_gb": 1.22
+}

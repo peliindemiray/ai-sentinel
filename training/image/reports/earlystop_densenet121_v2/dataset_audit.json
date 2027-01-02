@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "train": {
+      "Real": 90000,
+      "AI-Generated": 90000
+    },
+    "val": {
+      "Real": 5000,
+      "AI-Generated": 5000
+    },
+    "test": {
+      "Real": 5000,
+      "AI-Generated": 5000
+    }
+  },
+  "manifest_sha256": "0075c01cd8a199fc97809f74ec32b5961fbfd386d705d7efa611adc5928e7ac4",
+  "distinct_paths": 200000,
+  "hash_entries_checked": 200000,
+  "ai_generator_names": {
+    "train": 2760,
+    "val": 1604,
+    "test": 173
+  },
+  "heldout_generator_name_overlap": 0,
+  "files_verified": false,
+  "note": "SHA-256 alanı mevcutsa manifest değerleri denetlenir; görseller yeniden hashlenmez. Üretici adı ayrılığı, mimari ailesi ayrılığı veya bütün yakın kopyaların yokluğu anlamına gelmez."
+}
